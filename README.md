@@ -35,5 +35,12 @@ I believe true mastery comes from understanding what happens beneath the surface
 </p>
 
 <p align="center">
+
+
+  𝙄𝙁 𝙔𝙊𝙐 𝙀𝙑𝙀𝙍 𝘼𝙄𝙈 𝘼𝙏 𝙈𝙀,
+𝙈𝘼𝙆𝙀 𝙎𝙐𝙍𝙀 𝙔𝙊𝙐 𝘿𝙊𝙉'𝙏 𝙈𝙄𝙎𝙎.
+𝘽𝙀𝘾𝘼𝙐𝙎𝙀 𝙄 𝙉𝙀𝙑𝙀𝙍 𝘿𝙊.
+
+— VΛNTHEX
   <b>— VΛNTHEX</b>
 </p>
